@@ -1,13 +1,22 @@
-### About Me:
-Hey, I'm Jettcodey, or Jett for short. I make Mods for [R.E.P.O.](https://store.steampowered.com/app/3241660/) like [MoreShopItems](https://thunderstore.io/c/repo/p/Jettcodey/MoreShopItems_Updated/) and [MenuLibExtras](https://thunderstore.io/c/repo/p/Jettcodey/MenuLibExtras/).\
-I also build Project Patchers and update Modding Wikis for a few other Games I'm interested in (and may make mods for in the future).
+### About Me
+Hey, I'm Jettcodey, or Jett for short. I work on Unity modding tools, mods, and modding wiki docs.
+
+**<ins>Modding Tools and Forks</ins>**:
+- [UnityExplorer](https://github.com/Jettcodey/UnityExplorer) and [UniverseLib](https://github.com/Jettcodey/UniverseLib) forks updated with Unity 6.3+ support.
+- [Unity-Project-Patcher](https://github.com/Jettcodey/unity-project-patcher) fork with Linux and Unity 6000+ support.
+- [Unity-PEAK-Project-Patcher](https://github.com/Jettcodey/unity-peak-project-patcher) and [Unity-CrashoutCrew-Project-Patcher](https://github.com/Jettcodey/unity-crashoutcrew-project-patcher) wrappers built for my updated patcher fork.
+- [NuGet-GameLib-Dehumidifier](https://github.com/Jettcodey/NuGet-GameLib-Dehumidifier) fork for publishing GameLibs packages for games like [PEAK](https://store.steampowered.com/app/3527290/).
+
+**<ins>Mods and Community contribution</ins>**:
+- [R.E.P.O.](https://store.steampowered.com/app/3241660/) mods like [MoreShopItems_Updated](https://thunderstore.io/c/repo/p/Jettcodey/MoreShopItems_Updated/).
+- Help maintaining important Libraries/Mods like [MenuLib](https://thunderstore.io/c/repo/p/REPOModding/MenuLib/) and [REPOConfig](https://thunderstore.io/c/repo/p/REPOModding/REPOConfig/) for the R.E.P.O. Modding Community and more.
+- Contributing to Modding wikis like the [R.E.P.O. Modding Wiki](https://repomods.com/) and the [PEAK Modding Wiki](https://peak.modding-community.com/).
 
 #### 🌐Where you can find me:
 [![Discord](https://img.shields.io/badge/Discord-%235865F2.svg?style=flat&logo=discord&logoColor=white)](https://discord.com/users/715791748273668126)
 [![Bluesky](https://img.shields.io/badge/Bluesky-0285FF?style=flat&logo=bluesky&logoColor=white)](https://bsky.app/profile/jettcodey.de)
 [![Thunderstore](https://img.shields.io/badge/-Thunderstore-101028?style=flat&logo=thunderstore&logoColor=24FFAB)](https://thunderstore.io/c/repo/p/Jettcodey/)
 [![Ko-fi](https://img.shields.io/badge/Ko--fi-%23FF5E5B.svg?style=flat&logo=ko-fi&logoColor=white)](https://ko-fi.com/jettcodey)
-<!--[![Reddit](https://img.shields.io/badge/Reddit-%23FF4500.svg?style=flat&logo=reddit&logoColor=white)](https://www.reddit.com/user/Jettcodey/) - Fck Age verification -->
 
 #### 🎶Currently Listening to:
 [![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31rkppeweuiu5mnunewx72dmogqu&cover_image=true&theme=natemoo-re&show_offline=true&background_color=121212&interchange=true&bar_color=00ffe1&bar_color_cover=false)](https://spotify-github-profile.kittinanx.com/api/view?uid=31rkppeweuiu5mnunewx72dmogqu)
